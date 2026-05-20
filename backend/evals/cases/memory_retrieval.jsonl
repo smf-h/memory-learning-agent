@@ -1,0 +1,1 @@
+{"id":"react_weakness_recall","setupMessages":["我今天学了 React useEffect，但依赖数组还是不清楚。"],"query":"我 hooks 第二个参数哪里弱？","expectedMemoryIds":["weakness_programming_react_useeffect_dependencies"],"expectedLayer":"profile"}
